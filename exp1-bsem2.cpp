@@ -3,7 +3,7 @@
 using namespace std;
 
 class Student {
-public:
+private:
     int rollNo;
     string name;
     float marks;
