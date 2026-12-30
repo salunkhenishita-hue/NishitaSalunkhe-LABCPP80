@@ -6,12 +6,10 @@ int main()
     int num, largest, second;
 
     cout << "Enter 10 numbers:" << endl;
-
     for (int i = 1; i <= 10; i++)
     {
-        cin >> num;
-
-        if (i == 1)
+    cin >> num;
+     if (i == 1)
         {
             largest = num;
         }
@@ -27,6 +25,5 @@ int main()
     }
 
     cout << "Second largest number is: " << second;
-
     return 0;
 }
