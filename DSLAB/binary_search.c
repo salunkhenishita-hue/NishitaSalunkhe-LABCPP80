@@ -1,22 +1,17 @@
 
 #include <stdio.h>
-
 int main()
 {
     int DATA[10], ITEM;
     int LOW = 0, HIGH = 9, MID;
     int LOC = -1, i;
-
     printf("Enter array elements in sorted order:\n");
-
     for (i = 0; i < 10; i++)
     {
-        scanf("%d", &DATA[i]);
+    scanf("%d", &DATA[i]);
     }
-
     printf("Enter element to be searched:\n");
     scanf("%d", &ITEM);
-
     while (LOW <= HIGH)
     {
         MID = (LOW + HIGH) / 2;
@@ -28,18 +23,16 @@ int main()
         }
         else if (ITEM < DATA[MID])
         {
-            HIGH = MID - 1;
+        HIGH = MID - 1;
         }
         else
         {
-            LOW = MID + 1;
+        LOW = MID + 1;
         }
     }
-
-    if (LOC == -1)
-        printf("Search is unsuccessful");
+   if (LOC == -1)
+    printf("Search is unsuccessful");
     else
-        printf("Element found at location %d", LOC);
-
+    printf("Element found at location %d", LOC);
     return 0;
 }
